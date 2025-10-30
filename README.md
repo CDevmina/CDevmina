@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a personal Project of mine Named Tapiro.<br>👯 I’m looking to collaborate on Full-Stack Projects.<br>🌱 I’m currently learning at Plymouth University.<br>⚡ Fun fact - I like VScode.
+🔭 I’m currently working at WSO2.<br>👯 I’m looking to collaborate on Full-Stack Projects.<br>⚡ Fun fact - I like VScode.
 
 
 ## 🌐 Socials:
