@@ -11,7 +11,6 @@ Most of what I build sits around identity and access management, APIs, and the i
 | [**Tapiro**](https://github.com/CDevmina/Tapiro) | Microservices that sit between users and third-party services and handle consent, data collection and personalisation. My final year project. | Node.js, FastAPI, React, Auth0, Redis, Sentence Transformers |
 | [**authflow-lab**](https://github.com/CDevmina/authflow-lab) | OAuth 2.0 login with PKCE against Asgardeo or Keycloak, a token inspector that explains every claim, and an API that enforces scopes. | Java 21, Spring Boot, Helm, Azure Container Apps |
 | [**Scoop**](https://github.com/CDevmina/Scoop) | Movie booking site where seats update live for everyone on the page. | Express, Socket.io, MongoDB, Redis, React |
-| [**Nota**](https://github.com/CDevmina/nota) | Product homepage where every section is edited in a self-hosted Strapi CMS. | Next.js 15, TypeScript, Strapi 5, Railway |
 | [**Room Designer**](https://github.com/CDevmina/HCI-Group-Project) | Furniture store with a 3D room editor so customers can place furniture before buying. Team project. | React, React Three Fiber, Tailwind |
 | [**Expressway Automation**](https://github.com/CDevmina/IOT) | Reads number plates at expressway entrances in under 3 seconds, rain or low light. | Python, YOLOv8, EasyOCR |
 
